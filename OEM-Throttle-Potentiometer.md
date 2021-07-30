@@ -1,10 +1,8 @@
 ### High-Level Purpose: 
+<img src="https://github.com/jimenezjose/EV-GrandPrix/blob/main/Physical_Throttle.jpg" width="30%">
+
     The press of a mechanical throttle will map to an analog voltage in the range of 0V-5V. Additionally, 
     the mechanical pedal is a manual override for the go-kart's autonomous mode. 
-
-will override the go-kart's autonomous mode 
-
-<img src="https://github.com/jimenezjose/EV-GrandPrix/blob/main/Physical_Throttle.jpg" width="30%">
 
 ### Schematic:
 <img src="https://github.com/jimenezjose/EV-GrandPrix/blob/main/OEM_Throttle_Potentiometer.png" width="50%">
