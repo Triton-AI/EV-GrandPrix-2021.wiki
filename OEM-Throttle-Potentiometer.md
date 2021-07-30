@@ -1,4 +1,3 @@
-# OEM Throttle Potentiometer
 ##### High-Level Purpose: 
 The press of a mechanical throttle will map to an analog voltage in the range of 0V-5V.
 
