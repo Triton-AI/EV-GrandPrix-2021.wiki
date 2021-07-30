@@ -6,9 +6,13 @@
 ### Schematic:
 <img src="https://github.com/jimenezjose/EV-GrandPrix/blob/main/OEM_Throttle_Potentiometer.png" width="50%">
 
-### Details: 
+### Extra: 
     OEM Throttle Potentiometer consists of 2 independent circuits, a potentiometer, and a switch. 
-    The Potentiometer Output pin is the output of a voltage divider using resistor values 220Ω and the internal variable resistor value. The Pedal Switch NO pin is active high once the mechanical pedal is pressed on.
 
-![Alt Text](https://github.com/jimenezjose/EV-GrandPrix/blob/main/Inner_Throttle_Potentiometer_Circuit.png)
-![Alt Text](https://github.com/jimenezjose/EV-GrandPrix/blob/main/Inner_Throttle_Microswitch_Circuit.png)
+##### Internal Potentiometer Circuit:
+    The Potentiometer Output pin is the output of a voltage divider using resistor values 220Ω and the internal variable resistor value.
+<img src="https://github.com/jimenezjose/EV-GrandPrix/blob/main/Inner_Throttle_Potentiometer_Circuit.png" width="50%">
+
+##### Internal Microswitch Circuit:
+    The Pedal Switch NO pin is active high once the mechanical pedal is pressed on.
+<img src="https://github.com/jimenezjose/EV-GrandPrix/blob/main/Inner_Throttle_Microswitch_Circuit.png" width="50%">
