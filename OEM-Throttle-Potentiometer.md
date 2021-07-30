@@ -3,7 +3,7 @@
 
 <img src="https://github.com/jimenezjose/EV-GrandPrix/blob/main/Physical_Throttle.jpg" width="40%">
 
-##### Schematic:
+### Schematic:
 <img src="https://github.com/jimenezjose/EV-GrandPrix/blob/main/OEM_Throttle_Potentiometer.png" width="75%">
 
 ### Details: 
