@@ -1,7 +1,8 @@
 ### High-Level Purpose: 
-    The press of a mechanical throttle will map to an analog voltage in the range of 0V-5V. Additionally, the mechanical pedal is a manual override for the go-kart's autonous mode. 
+    The press of a mechanical throttle will map to an analog voltage in the range of 0V-5V. Additionally, 
+    the mechanical pedal is a manual override for the go-kart's autonomous mode. 
 
-will override the go-kart's autonomus mode 
+will override the go-kart's autonomous mode 
 
 <img src="https://github.com/jimenezjose/EV-GrandPrix/blob/main/Physical_Throttle.jpg" width="30%">
 
@@ -9,7 +10,7 @@ will override the go-kart's autonomus mode
 <img src="https://github.com/jimenezjose/EV-GrandPrix/blob/main/OEM_Throttle_Potentiometer.png" width="50%">
 
     This OEM Throttle Potentiometer consists of two inputs and two outputs. The Pedal Switch Input voltage expects Vdd=+48V and the 5V 
-    Potentiometer Input expects +5V. The Potentiometer Ouput runs in an analog voltage range of (0V, +5V). The Pedal Swicth NO is a digital 
+    Potentiometer Input expects +5V. The Potentiometer Output runs in an analog voltage range of (0V, +5V). The Pedal Switch NO is a digital 
     output pin that reports logical HIGH for a pressed state of the throttle and LOW otherwise. 
 
 ### Extra: 
