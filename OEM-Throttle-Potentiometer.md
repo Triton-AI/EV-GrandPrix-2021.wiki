@@ -3,4 +3,4 @@
 
 ##### Details: 
     OEM Throttle Potentiometer consists of 2 independent circuits, a potentiometer, and a switch. 
-The Potentiometer Output pin is the output of a voltage divider using resistor values 220Ω and the internal variable resistor value. The Pedal Switch NO pin is active high once the mechanical pedal is pressed on.
+    The Potentiometer Output pin is the output of a voltage divider using resistor values 220Ω and the internal variable resistor value. The Pedal Switch NO pin is active high once the mechanical pedal is pressed on.
