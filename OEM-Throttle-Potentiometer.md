@@ -1,7 +1,10 @@
-![Alt Text](https://github.com/jimenezjose/EV-GrandPrix/blob/main/OEM_Throttle_Potentiometer.png)
-
 ##### High-Level Purpose: 
     The press of a mechanical throttle will map to an analog voltage in the range of 0V-5V.
+
+
+![Alt Text](https://github.com/jimenezjose/EV-GrandPrix/blob/main/Physical_Throttle.jpg)
+
+![Alt Text](https://github.com/jimenezjose/EV-GrandPrix/blob/main/OEM_Throttle_Potentiometer.png)
 
 ##### Details: 
     OEM Throttle Potentiometer consists of 2 independent circuits, a potentiometer, and a switch. 
