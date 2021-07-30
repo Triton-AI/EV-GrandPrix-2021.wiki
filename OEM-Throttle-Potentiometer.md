@@ -3,7 +3,7 @@
 
 <img src="https://github.com/jimenezjose/EV-GrandPrix/blob/main/Physical_Throttle.jpg" width="40%">
 
-![Alt Text](https://github.com/jimenezjose/EV-GrandPrix/blob/main/OEM_Throttle_Potentiometer.png)
+<img src="https://github.com/jimenezjose/EV-GrandPrix/blob/main/OEM_Throttle_Potentiometer.png" width="40%">
 
 ##### Details: 
     OEM Throttle Potentiometer consists of 2 independent circuits, a potentiometer, and a switch. 
