@@ -1,8 +1,7 @@
 ##### High-Level Purpose: 
     The press of a mechanical throttle will map to an analog voltage in the range of 0V-5V.
 
-
-![Alt Text](https://github.com/jimenezjose/EV-GrandPrix/blob/main/Physical_Throttle.jpg)
+<img src="https://github.com/jimenezjose/EV-GrandPrix/blob/main/Physical_Throttle.jpg" width="75%">
 
 ![Alt Text](https://github.com/jimenezjose/EV-GrandPrix/blob/main/OEM_Throttle_Potentiometer.png)
 
