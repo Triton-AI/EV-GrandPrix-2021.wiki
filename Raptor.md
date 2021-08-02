@@ -1,0 +1,1 @@
+The New Eagle Raptor is an industry-grade programmable ECU. The advantage of using this ECU is that the developer does not need to understand the details of the internal hardware to program it. More info is on the _Raptor-Platoform_ home page [here](https://wiki.neweagle.net/index.php?title=Raptor-Platform).
