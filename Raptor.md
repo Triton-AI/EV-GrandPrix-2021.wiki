@@ -1,6 +1,6 @@
 The following is an account of how I am able to successfully program the ECU, New Eagle Raptor.
 
-The New Eagle Raptor is an industry-grade programmable ECU. 
+The New Eagle Raptor is an industry-grade programmable ECU. More info [here](https://wiki.neweagle.net/index.php?title=GCM196#Data_Sheets).
 
 ##### My thoughts:
       So far from the looks of it, the choice of this ECU is a bit of overhead, especially because we are only
