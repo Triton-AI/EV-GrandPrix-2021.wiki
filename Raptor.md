@@ -1,4 +1,4 @@
-The following is an account of how I am able to successfully program the ECU - Raptor.
+The following is an account of how I am able to successfully program the ECU, New Eagle Raptor.
 
 The New Eagle Raptor is an industry-grade programmable ECU. More info on the _Raptor-Platoform_: [here](https://wiki.neweagle.net/index.php?title=Raptor-Platform). 
 
