@@ -10,3 +10,13 @@ The New Eagle Raptor is an industry-grade programmable ECU. More info on the _Ra
     information to each other (hence for the rise of CAN protocol in 2004 after its invention in 1991). So 
     I can see the Raptor being necessary upon the stage of adding the plethora of sensors for the perception 
     stack.
+
+### Getting started on Raptor-Dev
+I read and followed the instructions [here](https://wiki.neweagle.net/index.php?title=Raptor-Dev) - under the _Getting Started_ section. Here is what I did.
+* Watched this [video](https://youtu.be/0NUIJRQIrdM).
+* Download Matlab. (additionally, enable the following tools)
+    - Embedded Coder
+    - MATLAB Coder
+    - Simulink Coder
+* Download Raptor Dev: [here](https://software.neweagle.net/downloads/)
+* 
