@@ -20,6 +20,6 @@ I read and followed the instructions [here](https://wiki.neweagle.net/index.php?
     - Simulink Coder
 * Download Raptor Software (Raptor-Dev, Raptor-Cal, Raptor-CAN): [here](https://software.neweagle.net/downloads/)
 * Raptor-Dev
-    - Raptor Configuration Editor
+    - Raptor Configuration Editor (search in windows search bar)
         * Select MathWorks Version to Raptor-Dev executable.
 ![Alt Text](https://github.com/jimenezjose/EV-GrandPrix-2021/blob/main/images/raptor/RaptorConfigurationEditor-Screenshot.png)
