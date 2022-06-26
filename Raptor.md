@@ -28,3 +28,6 @@ I read and followed the instructions [here](https://wiki.neweagle.net/index.php?
     - Enter Credentials
 
 ![Alt Text](https://github.com/jimenezjose/EV-GrandPrix-2021/blob/main/images/raptor/NewEagleLicenseViewer-Screenshot.png)
+
+* Open Matlab
+![Alt Text](https://github.com/jimenezjose/EV-GrandPrix-2021/blob/main/images/raptor/MATLAB-init-Screenshot.png)
