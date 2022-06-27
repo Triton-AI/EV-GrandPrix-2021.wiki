@@ -29,5 +29,19 @@ I read and followed the instructions [here](https://wiki.neweagle.net/index.php?
 
 ![Alt Text](https://github.com/jimenezjose/EV-GrandPrix-2021/blob/main/images/raptor/NewEagleLicenseViewer-Screenshot.png)
 
+### Create your first Simulink model using Raptor-Dev.
 * Open Matlab
+    - The Raptor-Dev software should automatically initialize at start-up.
+
 ![Alt Text](https://github.com/jimenezjose/EV-GrandPrix-2021/blob/main/images/raptor/MATLAB-init-Screenshot.png)
+
+* For completeness here is the referenced [Getting Started Guide](TODO).
+* Execute `>> raptor_create_project('Hello_World')`
+* When prompted to select ECU target, select `GCM-1793-196-1503`
+
+![Alt Text](https://github.com/jimenezjose/EV-GrandPrix-2021/blob/main/images/raptor/FirstSimulinkModel-Screenshot.png)
+
+* Congratulations on getting your workspace setup! Happy Hacking.
+ 
+* Extra: [Training Videos](https://urldefense.proofpoint.com/v2/url?u=https-3A__wiki.neweagle.net_index.php-3Ftitle-3DRaptor-2DTraining-23Training-5FVideos&d=DwMGaQ&c=-35OiAkTchMrZOngvJPOeA&r=noiQCX4aAjw_K2MOoagOrA&m=JesoMRURkOrMXzQL7hEaajwkLk5NfjwmRLpjwpASRLg&s=MURNxgucKKLrV7W4eKAe0SC34THAkNvDQeXVsMXYYTM&e=)
+> I'd suggest starting from Video 5.
