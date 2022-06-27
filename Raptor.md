@@ -43,5 +43,5 @@ I read and followed the instructions [here](https://wiki.neweagle.net/index.php?
 
 * Congratulations on getting your workspace setup! Happy Hacking.
  
-* Extra: [Training Videos](https://urldefense.proofpoint.com/v2/url?u=https-3A__wiki.neweagle.net_index.php-3Ftitle-3DRaptor-2DTraining-23Training-5FVideos&d=DwMGaQ&c=-35OiAkTchMrZOngvJPOeA&r=noiQCX4aAjw_K2MOoagOrA&m=JesoMRURkOrMXzQL7hEaajwkLk5NfjwmRLpjwpASRLg&s=MURNxgucKKLrV7W4eKAe0SC34THAkNvDQeXVsMXYYTM&e=)
+* [Training Videos](https://urldefense.proofpoint.com/v2/url?u=https-3A__wiki.neweagle.net_index.php-3Ftitle-3DRaptor-2DTraining-23Training-5FVideos&d=DwMGaQ&c=-35OiAkTchMrZOngvJPOeA&r=noiQCX4aAjw_K2MOoagOrA&m=JesoMRURkOrMXzQL7hEaajwkLk5NfjwmRLpjwpASRLg&s=MURNxgucKKLrV7W4eKAe0SC34THAkNvDQeXVsMXYYTM&e=)
 > I'd suggest starting from Video 5.
