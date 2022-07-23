@@ -24,6 +24,8 @@ I read and followed the instructions [here](https://wiki.neweagle.net/index.php?
 ![image](https://user-images.githubusercontent.com/25737656/180600399-512cd323-7727-4f28-aa25-d51d12415b58.png)
 
 * Download Raptor Software (Raptor-Dev, Raptor-Cal, Raptor-CAN): [here](https://software.neweagle.net/downloads/)
+![image](https://user-images.githubusercontent.com/25737656/180600873-c8341aa1-3cfd-4265-92db-9b9d45b975e0.png)
+
 * Raptor Configuration Editor (use the Windows search bar)
     - Select MathWorks Version to Raptor-Dev executable.
 
