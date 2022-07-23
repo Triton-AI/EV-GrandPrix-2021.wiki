@@ -14,11 +14,11 @@ The New Eagle Raptor is an industry-grade programmable ECU. More info [here](htt
 ### Getting started on Raptor-Dev
 I read and followed the instructions [here](https://wiki.neweagle.net/index.php?title=Raptor-Dev) - under the _Getting Started_ section. Here is what I did.
 * Watched this [video](https://youtu.be/0NUIJRQIrdM).
-* Download Matlab. (additionally, enable the following tools)
+* Download Matlab *2021b*. (additionally, enable the following tools)
     - Embedded Coder
     - MATLAB Coder
     - Simulink Coder
-* Download Raptor Software (Raptor-Dev, Raptor-Cal, Raptor-CAN): [here](https://software.neweagle.net/downloads/)
+* Download Raptor Software (Raptor-Dev, Raptor-Cal, Raptor-CAN associated with Matlab 2021b): [here](https://software.neweagle.net/downloads/)
 * Raptor Configuration Editor (use the Windows search bar)
     - Select MathWorks Version to Raptor-Dev executable.
 
