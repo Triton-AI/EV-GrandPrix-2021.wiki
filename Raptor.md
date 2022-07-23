@@ -21,6 +21,8 @@ I read and followed the instructions [here](https://wiki.neweagle.net/index.php?
     - MATLAB Coder
     - Simulink Coder
     - Stateflow
+![image](https://user-images.githubusercontent.com/25737656/180600399-512cd323-7727-4f28-aa25-d51d12415b58.png)
+
 * Download Raptor Software (Raptor-Dev, Raptor-Cal, Raptor-CAN): [here](https://software.neweagle.net/downloads/)
 * Raptor Configuration Editor (use the Windows search bar)
     - Select MathWorks Version to Raptor-Dev executable.
