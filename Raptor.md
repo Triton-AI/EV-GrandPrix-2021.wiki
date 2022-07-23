@@ -34,6 +34,8 @@ I read and followed the instructions [here](https://wiki.neweagle.net/index.php?
 
 ![Alt Text](https://github.com/jimenezjose/EV-GrandPrix-2021/blob/main/images/raptor/NewEagleLicenseViewer-Screenshot.png)
 
+Download HighTec Compiler. Contact New Eagle for software access to the compiler.
+
 ### Create your first Simulink model using Raptor-Dev.
 * Open Matlab
     - The Raptor-Dev software should automatically initialize at start-up.
