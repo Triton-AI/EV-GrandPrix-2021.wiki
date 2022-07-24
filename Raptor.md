@@ -29,7 +29,7 @@ I read and followed the instructions [here](https://wiki.neweagle.net/index.php?
 * Raptor Configuration Editor (use the Windows search bar)
     - Select MathWorks Version to Raptor-Dev executable.
 
-![Alt Text](https://github.com/jimenezjose/EV-GrandPrix-2021/blob/main/images/raptor/RaptorConfigurationEditor-Screenshot.png)
+![image](https://user-images.githubusercontent.com/25737656/180664095-1f0d0b83-5de6-4fa6-81bc-7db815780114.png)
 
 * New Eagle License Viewer (use the Windows search bar)
     - Enter Credentials
