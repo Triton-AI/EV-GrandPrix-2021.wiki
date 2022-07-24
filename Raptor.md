@@ -31,12 +31,10 @@ I read and followed the instructions [here](https://wiki.neweagle.net/index.php?
 
 ![image](https://user-images.githubusercontent.com/25737656/180664095-1f0d0b83-5de6-4fa6-81bc-7db815780114.png)
 
-![Alt Text](https://github.com/Triton-AI/EV-GrandPrix-2021/blob/main/images/raptor/NewEagleLicenseViewer-Screenshot.png)
-
 * New Eagle License Viewer (use the Windows search bar)
     - Enter Credentials
 
-![image](https://user-images.githubusercontent.com/25737656/180664613-f0259e88-15b4-4d76-b277-54c55f6ec416.png)
+![Alt Text](https://github.com/Triton-AI/EV-GrandPrix-2021/blob/main/images/raptor/NewEagleLicenseViewer-Screenshot.png)
 
 Download [HighTec Compiler](https://drive.google.com/file/d/1QBq-luOPl0e0_sFughlYD5LfPS_uCjoB/view?usp=sharing). Contact New Eagle for software access to the compiler.
 
