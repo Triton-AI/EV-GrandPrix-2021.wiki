@@ -42,7 +42,7 @@ Download [HighTec Compiler](https://drive.google.com/file/d/1QBq-luOPl0e0_sFughl
 * Open Matlab
     - The Raptor-Dev software should automatically initialize at start-up.
 
-![Alt Text](https://github.com/jimenezjose/EV-GrandPrix-2021/blob/main/images/raptor/MATLAB-init-Screenshot.png)
+![image](https://user-images.githubusercontent.com/25737656/180664632-b50d11d8-0caf-4c9a-b0bf-c61de6cd0ebe.png)
 
 * For completeness here is the referenced [Getting Started Guide](TODO).
 * Execute `>> raptor_create_project('Hello_World')`
