@@ -23,6 +23,8 @@ I read and followed the instructions [here](https://wiki.neweagle.net/index.php?
     - Stateflow
 ![image](https://user-images.githubusercontent.com/25737656/180600399-512cd323-7727-4f28-aa25-d51d12415b58.png)
 
+Download [HighTec Compiler](https://drive.google.com/file/d/1QBq-luOPl0e0_sFughlYD5LfPS_uCjoB/view?usp=sharing). Contact New Eagle for software access to the compiler.
+
 * Download Raptor Software (Raptor-Dev, Raptor-Cal, Raptor-CAN): [here](https://software.neweagle.net/downloads/)
 ![image](https://user-images.githubusercontent.com/25737656/180600873-c8341aa1-3cfd-4265-92db-9b9d45b975e0.png)
 
@@ -35,8 +37,6 @@ I read and followed the instructions [here](https://wiki.neweagle.net/index.php?
     - Enter Credentials
 
 ![Alt Text](https://github.com/Triton-AI/EV-GrandPrix-2021/blob/main/images/raptor/NewEagleLicenseViewer-Screenshot.png)
-
-Download [HighTec Compiler](https://drive.google.com/file/d/1QBq-luOPl0e0_sFughlYD5LfPS_uCjoB/view?usp=sharing). Contact New Eagle for software access to the compiler.
 
 ### Create your first Simulink model using Raptor-Dev.
 * Open Matlab
